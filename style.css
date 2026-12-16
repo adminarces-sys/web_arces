@@ -199,8 +199,7 @@ button:focus-visible {
     margin-top: 5px;
     font-size: 10px;
     font-weight: 600;
-    letter-spacing: 1.4px;
-    text-transform: uppercase;
+    letter-spacing: 0.6px;
     color: var(--gris-acero);
 }
 
@@ -289,8 +288,7 @@ button:focus-visible {
     gap: 8px;
     font-size: 13px;
     font-weight: 600;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
+    letter-spacing: 0.4px;
     color: #7FD4F7;
     background: rgba(0, 168, 240, 0.12);
     border: 1px solid rgba(0, 168, 240, 0.35);
@@ -611,8 +609,7 @@ button:focus-visible {
     display: inline-block;
     font-size: 12.5px;
     font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    letter-spacing: 0.6px;
     color: #0568A6;
     background: rgba(0, 168, 240, 0.10);
     padding: 7px 15px;
@@ -1060,8 +1057,7 @@ button:focus-visible {
 .tarjeta-cta-hint {
     font-size: 13px;
     font-weight: 600;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+    letter-spacing: 0.3px;
     color: var(--blanco);
 }
 
@@ -1104,8 +1100,7 @@ button:focus-visible {
 .footer-col h4 {
     color: var(--blanco);
     font-size: 15px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+    letter-spacing: 0.3px;
     margin-bottom: 18px;
 }
 
