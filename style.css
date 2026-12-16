@@ -164,6 +164,7 @@ button:focus-visible {
     display: inline-flex;
     align-items: center;
     gap: 12px;
+    flex-shrink: 0;
 }
 
 .logo picture {
@@ -188,6 +189,7 @@ button:focus-visible {
     font-weight: 800;
     font-size: 24px;
     letter-spacing: 0.5px;
+    white-space: nowrap;
     color: var(--azul-marino);
 }
 
@@ -1517,7 +1519,7 @@ button:focus-visible {
     }
 }
 
-@media (min-width: 901px) and (max-width: 1260px) {
+@media (min-width: 1141px) and (max-width: 1260px) {
     .logo-lema {
         display: none;
     }
@@ -1532,7 +1534,11 @@ button:focus-visible {
     }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1140px) {
+    .logo-lema {
+        display: none;
+    }
+
     .hamburguesa {
         display: flex;
     }
@@ -1600,7 +1606,9 @@ button:focus-visible {
     .menu-abierto .hamburguesa span:nth-child(3) {
         transform: translateY(-8px) rotate(-45deg);
     }
+}
 
+@media (max-width: 900px) {
     .hero {
         padding-top: calc(var(--alto-header) + 40px);
     }
